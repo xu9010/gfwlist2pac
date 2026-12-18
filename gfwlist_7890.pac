@@ -1,6 +1,6 @@
 /**
  * genpac 3.0.1 https://github.com/JinnLynn/genpac
- * GFWList Last-Modified: 2026-12-17 13:58:08
+ * GFWList Last-Modified: 2026-12-18 13:58:24
  * GFWList From: online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
  */
 
@@ -1128,6 +1128,7 @@ var rules = [
             "eevpn.com",
             "efksoft.com",
             "efukt.com",
+            "ehgt.org",
             "eic-av.com",
             "eireinikotaerukai.com",
             "eksisozluk.com",
@@ -2136,6 +2137,7 @@ var rules = [
             "itemfix.com",
             "itiger.com",
             "itigerup.com",
+            "itsacg.com",
             "itshidden.com",
             "itweet.net",
             "iuhrdf.org",
@@ -2704,6 +2706,7 @@ var rules = [
             "nfscofficial.com",
             "nftstorage.link",
             "nga.mil",
+            "nhentai.com",
             "nhentai.net",
             "nic.cz.cc",
             "nic.gov",
